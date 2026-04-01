@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
 import ToDoList from './assets/ToDoList'
 import './App.css'
 
